@@ -1,0 +1,10 @@
+openai
+pydantic
+huggingface_hub
+transformers
+python-dotenv
+psycopg[binary]
+streamlit
+pandas
+sqlalchemy
+google-genai

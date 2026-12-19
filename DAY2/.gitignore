@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# API credentials
+secrets.json
+credentials.json
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Model files
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Logs
+*.log
+
+# VS Code local settings
+.vscode/

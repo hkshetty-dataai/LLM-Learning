@@ -1,0 +1,8 @@
+openai
+pydantic
+python-dotenv
+psycopg[binary]
+streamlit
+pandas
+sqlalchemy
+google-genai
